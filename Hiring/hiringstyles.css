@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main-bg {
+    min-height: 100vh;
+    background-size: cover;
+    background-color: #f7f5f2;
+}
+.hire {
+    font-family: Monospace;
+    font-weight: Bold;
+    margin-top: 50px;
+    font-size: 100px !important;
+}
+
+.txt {
+    font-family: Serif;
+    font-size: 25px;
+}
+
+.role-box-line {
+    border-right: 2px solid black;
+}
+
+.roles {
+    font-family: Serif;
+    font-weight: 500;
+    font-size: clamp(1rem, 10vw, 2rem);
+}
+
+.icn {
+    margin-right: 20px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.cont {
+    border: 2px solid green;
+    border-radius: 12px;
+}
